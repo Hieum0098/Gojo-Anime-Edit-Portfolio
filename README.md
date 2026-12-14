@@ -17,10 +17,10 @@ A fan-made anime editing project featuring Gojo Satoru from Jujutsu Kaisen.
 - Audio Synchronization
 
 ## Final Video
-[Watch Final Video – Google Drive](DÁN_LINK_VIDEO_MP4)
+[Watch Final Video – Google Drive]((https://drive.google.com/file/d/165YCewCwtJ9UoMFDimTEqaUyL0PsAhnp/view?usp=sharing))
 
 ## Download Project
-[Download DaVinci Resolve Project – ZIP](DÁN_LINK_FILE_ZIP)
+[Download Gojo Anime Edit Project (.ZIP)](https://drive.google.com/file/d/165YCewCwtJ9UoMFDimTEqaUyL0PsAhnp/view?usp=sharing)
 
 ## Software
 DaVinci Resolve
